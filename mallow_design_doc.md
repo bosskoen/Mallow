@@ -36,6 +36,7 @@ Container library; the STL replacement.
 - [ ] stress test stl
 - [ ] refrence stable unordered map or maby a uniqpointer stile thing
 - [ ] hashmap inserts doent move key
+- [ ] hash map key is not requered to be hasheble
 
 
 ### io (file handling) — *planned*

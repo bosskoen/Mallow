@@ -3,6 +3,7 @@ generated/
 html/
 latex/
 docs/
+.cache/
 
 
 # --- CMake in-source pollution (in case a stray `cmake .` happens again) ---

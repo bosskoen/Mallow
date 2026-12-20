@@ -1,4 +1,7 @@
 #pragma once
+#include "compilers.h"
+#include "traits.h"
+
 namespace core{
 	/// \brief splitmix64 finalizer: strong avalanche, cheap. Used to scramble
 	///        raw key bits so H1/H2 are well distributed even for sequential keys.

@@ -36,6 +36,10 @@ if(MSVC)
         add_compile_options(/fp:contract)          # FMA baseline, just allow fusion
     endif()
 
+    if(CMAKE_CXX_COMPILER_ID STREQUAL "Clang")   # clang-cl
+        add_compile_options(/clang:-fno-math-errno)
+    endif()
+    
     # add asmble for __chtstk
     ##enable_language(ASM_MASM)
     add_compile_options(/Gs2147483647)
